@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
